@@ -1,0 +1,68 @@
+.project-card {
+  background: linear-gradient(180deg, var(--bg-card), var(--bg-soft));
+  border: 1px solid var(--border);
+  border-radius: 1.3rem;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--accent);
+}
+
+.project-image {
+  height: 190px;
+  background: #020617;
+}
+
+.project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.project-info {
+  padding: 1.4rem;
+}
+
+.project-info h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.7rem;
+}
+
+.project-info p {
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.project-info span {
+  display: block;
+  color: var(--accent);
+  font-size: 0.9rem;
+  margin-bottom: 1.2rem;
+}
+
+.project-info a {
+  display: inline-block;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.project-info a:hover {
+  color: var(--accent);
+}
+
+.project-image {
+  overflow: hidden;
+  display: block;
+}
+
+.project-image img {
+  transition: transform 0.4s ease;
+}
+
+.project-card:hover .project-image img {
+  transform: scale(1.05);
+}
